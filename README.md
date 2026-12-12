@@ -264,6 +264,10 @@ and Kubernetes ones run where such an app is.
 and of webship-js, read from their packages: every phrase an AI item shows must match one of them. Refresh it with
 `node tests/fixtures/refresh-step-definitions.js` from a project whose testing stack is set up.
 
+## Sponsor
+
+Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
 ## License
 
 ISC (see `LICENSE`).
